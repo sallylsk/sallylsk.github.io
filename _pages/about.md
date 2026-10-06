@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About Me
-I am a fourth-year Ph.D. student in the ML program of Geogia Tech advised by [Prof. Pan Li](https://sites.google.com/view/panli-purdue/home?authuser=0). Prior to that, I received my B.S. degree (Stat, Math and Computer Science) and my M.S. degree (Computer Science) both from Purdue University. 
+I am a final-year Ph.D. student in the ML program of Geogia Tech advised by [Prof. Pan Li](https://sites.google.com/view/panli-purdue/home?authuser=0). Prior to that, I received my B.S. degree (Stat, Math and Computer Science) and my M.S. degree (Computer Science) both from Purdue University. 
 
 My research focuses on large language models, AI agents, and trustworthy machine learning, with a particular focus on structured information, including graph- and network-structured data, time series, etc.
 
@@ -31,6 +31,7 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 
 
 # 🔥 News
+- *2026.07*: &nbsp;🎉🎉 Our paper [Parallel-Synthesis](https://arxiv.org/abs/2606.14672) is accepted by NeurIPS'26! Thanks to all my collaborators. See you in Atlanta:)
 - *2026.07*: &nbsp;🎉🎉 Our paper [Struc-EMB](https://arxiv.org/abs/2510.08774) is accepted by COLM'26! Thanks to all my collaborators.
 - *2026.06*: &nbsp; Our paper [Parallel-Synthesis](https://arxiv.org/abs/2606.14672) and [KVEraser](https://arxiv.org/abs/2606.17034) (lead by [Mufei](https://mufeili.github.io/)) are now available on arXiv. Feel free to check them out!
 - *2026.05*: I’m starting as a Research Scientist Intern at Meta Central Applied Science team, based in Menlo Park, CA. Would love to connect if you are around:)
@@ -39,12 +40,13 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv </div><img src='images/Parallel-Synthesis.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS'26 </div><img src='images/Parallel-Synthesis.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Towards Direct Latent-Space Synthesis for Parallel Branches in LLM-Agent Workflows](https://arxiv.org/abs/2606.14672) \\
 **Shikun Liu**, Mufei Li, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li\\
 <a href="https://arxiv.org/abs/2606.14672"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/Parallel-Synthesis"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
 </div>
 </div>
 
@@ -54,6 +56,7 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 [KVEraser: Learning to Steer KV Cache for Efficient Localized Context Erasings](https://arxiv.org/abs/2606.17034) \\
 Mufei Li, **Shikun Liu**, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li\\
 <a href="https://arxiv.org/abs/2606.17034"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/KVEraser"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
 </div>
 </div>
 
