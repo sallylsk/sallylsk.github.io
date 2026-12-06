@@ -3,7 +3,7 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About Me
-I am a final-year Ph.D. student in the ML program of Geogia Tech advised by [Prof. Pan Li](https://sites.google.com/view/panli-purdue/home?authuser=0). Prior to that, I received my B.S. degree (Stat, Math and Computer Science) and my M.S. degree (Computer Science) both from Purdue University. 
+I am a final-year Ph.D. student in the ML program of Geogia Tech advised by [Prof. Pan Li](https://sites.google.com/view/panli-purdue/home?authuser=0). Prior to that, I received my B.S. degree (Stat, Math and Computer Science) and my M.S. degree (Computer Science) both from Purdue University.
 
 My research focuses on large language models, AI agents, and trustworthy machine learning, with a particular focus on structured information, including graph- and network-structured data, time series, etc.
 
@@ -38,7 +38,11 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 - *2026.01*: &nbsp;🎉🎉 Our paper [TSA](https://arxiv.org/abs/2502.18334) (lead by [Hans](https://hans66hsu.github.io/)) gets accepted by AISTATS'26!
 - *2025.09*: &nbsp;🎉🎉 Our paper [Roft-Mol](https://arxiv.org/abs/2509.00614) and the [Graph-KV](https://arxiv.org/abs/2506.07334) lead by Haoyu gets accepted by NeurIPS'25, thanks to all my collaborators and congratulations to Haoyu and all co-authors! See you in San Diego:)
 
-# 📝 Publications 
+<span class='anchor' id='-publications'></span>
+
+# 📝 Selected Publications
+
+<p class="publication-note">First-author and co-first-author papers. * Equal contribution.</p>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS'26 </div><img src='images/Parallel-Synthesis.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -48,16 +52,6 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 <a href="https://arxiv.org/abs/2606.14672"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
 <a href="https://github.com/Graph-COM/Parallel-Synthesis"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
 <a href="{{ '/projects/parallel-synthesis/' | relative_url }}" aria-label="Parallel-Synthesis project page"><img src="{{ '/images/project-page-badge.svg' | relative_url }}" alt="Project Page"></a>
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv </div><img src='images/KVEraser.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[KVEraser: Learning to Steer KV Cache for Efficient Localized Context Erasings](https://arxiv.org/abs/2606.17034) \\
-Mufei Li, **Shikun Liu**, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li\\
-<a href="https://arxiv.org/abs/2606.17034"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
-<a href="https://github.com/Graph-COM/KVEraser"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
 </div>
 </div>
 
@@ -72,26 +66,6 @@ Mufei Li, **Shikun Liu**, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 D&B </div><img src='images/Roft-Mol.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-  
-[RoFt-Mol: Benchmarking Robust Fine-Tuning with Molecular Graph Foundation Models](https://arxiv.org/abs/2509.00614) \\
-**Shikun Liu\***, Deyu Zou\*, Nima Shoghi, Victor Fung, Kai Liu, Pan Li. **NeurIPS 2025 D&B (spotlight)**\\
-<a href="https://arxiv.org/abs/2509.00614"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
-<a href="https://github.com/Graph-COM/RoFt-Mol"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 </div><img src='images/graphkv.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-  
-[Graph-KV: Breaking Sequence via Injecting Structural Biases into Large Language Models](https://arxiv.org/abs/2506.07334) \\
-Haoyu Wang, Peihao Wang, Mufei Li, **Shikun Liu**, Siqi Miao, Zhangyang Wang, Pan Li. **NeurIPS 2025**\\
-<a href="https://arxiv.org/abs/2506.07334"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
-<a href="https://github.com/Graph-COM/GraphKV"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AISTATS 2026 </div><img src='images/TSA.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -102,13 +76,23 @@ Hans Hao-Hsun Hsu\*, **Shikun Liu\***, Han Zhao, Pan Li. \\
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2025 </div><img src='images/LLM-BP.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025 D&B </div><img src='images/Roft-Mol.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Model generalization on text attribute graphs: Principles with large language models](https://arxiv.org/abs/2502.11836) \\
-Haoyu Wang, **Shikun Liu**, Rongzhe Wei, Pan Li. **ICML 2025**\\
-<a href="https://arxiv.org/abs/2502.11836"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
-<a href="https://github.com/Graph-COM/LLM_BP"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+[RoFt-Mol: Benchmarking Robust Fine-Tuning with Molecular Graph Foundation Models](https://arxiv.org/abs/2509.00614) \\
+**Shikun Liu\***, Deyu Zou\*, Nima Shoghi, Victor Fung, Kai Liu, Pan Li. **NeurIPS 2025 D&B (spotlight)**\\
+<a href="https://arxiv.org/abs/2509.00614"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/RoFt-Mol"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024 D&B</div><img src='images/gdlds.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[GeSS: Benchmarking Geometric Deep Learning under Scientific Applications with Distribution Shifts](https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8063075b00168dc39bc81683619f1a8-Abstract-Datasets_and_Benchmarks_Track.html) \\
+Deyu Zou\*, **Shikun Liu\***, Siqi Miao, Victor Fung, Shiyu Chang, Pan Li. **NeurIPS 2024 Dataset and Benchmark**\\
+<a href="https://arxiv.org/abs/2310.08677"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/GDL_DS"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
 </div>
 </div>
 
@@ -119,16 +103,6 @@ Haoyu Wang, **Shikun Liu**, Rongzhe Wei, Pan Li. **ICML 2025**\\
 **Shikun Liu**, Deyu Zou, Han Zhao, Pan Li. **ICML 2024 (spotlight)** \\
 <a href="https://arxiv.org/abs/2403.01092"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
 <a href="https://github.com/Graph-COM/Pair-Align"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2024 D&B</div><img src='images/gdlds.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[GeSS: Benchmarking Geometric Deep Learning under Scientific Applications with Distribution Shifts]([https://arxiv.org/abs/2310.08677](https://proceedings.neurips.cc/paper_files/paper/2024/hash/a8063075b00168dc39bc81683619f1a8-Abstract-Datasets_and_Benchmarks_Track.html)) \\
-Deyu Zou\*, **Shikun Liu\***, Siqi Miao, Victor Fung, Shiyu Chang, Pan Li. **NeurIPS 2024 Dataset and Benchmark**\\
-<a href="https://arxiv.org/abs/2310.08677"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
-<a href="https://github.com/Graph-COM/GDL_DS"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
 </div>
 </div>
 
@@ -143,12 +117,43 @@ Deyu Zou\*, **Shikun Liu\***, Siqi Miao, Victor Fung, Shiyu Chang, Pan Li. **Neu
 </div>
 </div>
 
+<div class="publication-entry" markdown="1">
 
 [Semi-supervised graph neural networks for pileup noise removal](https://link.springer.com/article/10.1140/epjc/s10052-022-11083-5) \\
 Tianchun Li\*, **Shikun Liu\***, Yongbin Feng\*, Garyfallia Paspalaki, Nhan V. Tran, Miaoyuan Liu, Pan Li **The European Physical Journal C** and **NeurIPS 2021 AI4Science**
 <a href="https://link.springer.com/article/10.1140/epjc/s10052-022-11083-5"> <img alt="License" src="https://img.shields.io/static/v1?label=Pub&message=EPJC&color=blue"></a>
 <a href="https://openreview.net/forum?id=kTIngiqLU-X"> <img alt="License" src="https://img.shields.io/static/v1?label=Pub&message=NeurIPS%2721&color=blue"></a>
 
+</div>
+
+# Other Publications
+
+<div class="publication-entry" markdown="1">
+
+[KVEraser: Learning to Steer KV Cache for Efficient Localized Context Erasings](https://arxiv.org/abs/2606.17034) \\
+Mufei Li, **Shikun Liu**, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li. **arXiv, 2026**\\
+<a href="https://arxiv.org/abs/2606.17034"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/KVEraser"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+
+</div>
+
+<div class="publication-entry" markdown="1">
+
+[Graph-KV: Breaking Sequence via Injecting Structural Biases into Large Language Models](https://arxiv.org/abs/2506.07334) \\
+Haoyu Wang, Peihao Wang, Mufei Li, **Shikun Liu**, Siqi Miao, Zhangyang Wang, Pan Li. **NeurIPS 2025**\\
+<a href="https://arxiv.org/abs/2506.07334"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/GraphKV"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+
+</div>
+
+<div class="publication-entry" markdown="1">
+
+[Model generalization on text attribute graphs: Principles with large language models](https://arxiv.org/abs/2502.11836) \\
+Haoyu Wang, **Shikun Liu**, Rongzhe Wei, Pan Li. **ICML 2025**\\
+<a href="https://arxiv.org/abs/2502.11836"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
+<a href="https://github.com/Graph-COM/LLM_BP"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+
+</div>
 
 <span class='anchor' id='blog'></span>
 
@@ -158,5 +163,5 @@ I wrote [Beyond Sequences]({{ '/beyond-sequences/' | relative_url }}), a blog co
 
 
 <!-- # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->

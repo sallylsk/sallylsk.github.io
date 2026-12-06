@@ -107,3 +107,41 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.site-footer {
+    clear: both;
+    margin-top: 4rem;
+    border-top: 1px solid $border-color;
+    background: $lighter-gray;
+    color: $text-color;
+    font-size: .8rem;
+
+    a {
+        color: inherit;
+        text-decoration: none;
+        &:hover { text-decoration: underline; }
+    }
+}
+
+.page__content .publication-note {
+    color: #637078;
+    font-size: .85em;
+}
+
+.publication-entry {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid $border-color;
+
+    p { margin-bottom: 0; }
+}
+
+.site-footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: $x-large;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 2rem;
+}
