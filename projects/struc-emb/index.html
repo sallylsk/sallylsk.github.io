@@ -87,7 +87,7 @@
 @media(max-width:650px){.problem-equations .math-wide{display:none}.problem-equations .math-narrow{display:inline-block;margin-top:5px}}
 
 /* Connect each project to the broader research perspective. */
-.research-note{max-width:850px;margin:24px 0;color:var(--muted);font-size:14px;line-height:1.7}
+.research-note{max-width:720px;margin:20px auto 0;color:var(--muted);font-size:14px;line-height:1.65}
 .research-note a{font-weight:650;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
@@ -98,7 +98,7 @@
   <section class="hero wrap" aria-labelledby="page-title">
     <div class="hero-top"><span class="venue">COLM 2026</span><span class="affiliation">Georgia Institute of Technology</span></div>
     <div class="hero-grid">
-      <div><h1 id="page-title">Struc-EMB</h1><p class="paper-title">The Potential of Structure-Aware<br class="desktop-break"> Encoding in Language Embeddings</p><div class="authors"><a href="https://shikun-liu.com/" target="_blank" rel="noopener noreferrer">Shikun Liu</a><span>Haoyu Wang</span><span>Mufei Li</span><span>Pan Li</span></div><div class="actions"><a class="btn primary" href="paper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 2h7l4 4v12H5zM12 2v5h4M8 11h5M8 14h5"/></svg>Paper</a><a class="btn" href="https://github.com/Graph-COM/Struc-Emb" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 5L1 10l5 5M14 5l5 5-5 5M12 3L8 17"/></svg>Code</a><a class="btn" href="https://arxiv.org/abs/2510.08774" target="_blank" rel="noopener noreferrer">arXiv</a></div></div>
+      <div><h1 id="page-title">Struc-EMB</h1><p class="paper-title">The Potential of Structure-Aware<br class="desktop-break"> Encoding in Language Embeddings</p><div class="authors"><a href="https://shikun-liu.com/" target="_blank" rel="noopener noreferrer">Shikun Liu</a><span>Haoyu Wang</span><span>Mufei Li</span><span>Pan Li</span></div><div class="actions"><a class="btn primary" href="paper.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 2h7l4 4v12H5zM12 2v5h4M8 11h5M8 14h5"/></svg>Paper</a><a class="btn" href="https://github.com/Graph-COM/Struc-Emb" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 5L1 10l5 5M14 5l5 5-5 5M12 3L8 17"/></svg>Code</a><a class="btn" href="https://arxiv.org/abs/2510.08774" target="_blank" rel="noopener noreferrer">arXiv</a></div><p class="research-note">If you’re interested in the broader research direction behind this work, check out <a href="https://shikun-liu.com/beyond-sequences/">Beyond Sequences</a>, our blog on moving towards more capable and efficient LLMs and agents using structures in information and execution.</p></div>
       <div class="tldr"><span class="eyebrow">TL;DR</span><h2>Let connected texts shape<br>the embedding.</h2><p>Struc-EMB lets a target text <strong>read its related texts while being encoded</strong>. We study sequential encoding and reusable parallel key–value (KV) caches, then add context distillation and semantic balancing to preserve the target’s meaning.</p><div class="relation-tags"><span>Hyperlinks</span><span>Citations</span><span>Product relations</span></div></div>
     </div>
     <p class="hero-foot">A study of structure-aware embeddings with pretrained encoders, without encoder fine-tuning.</p>
@@ -214,7 +214,6 @@
   </div></section>
 
   <section class="closing wrap" aria-label="Takeaway and citation"><div class="takeaway"><h2>Keep the text.<br>Use its connections.</h2><p>Structure is most useful when the target text leaves something out. Struc-EMB shows that <strong>where context enters the encoder matters</strong>—and that preserving the target’s own meaning is just as important as adding more context.</p></div>
-    <p class="research-note">If you’re interested in the broader research direction behind this work, check out <a href="https://shikun-liu.com/beyond-sequences/">Beyond Sequences</a>, our blog on moving towards more capable and efficient LLMs and agents using structures in information and execution.</p>
       <details id="citation"><summary>Citation</summary><div class="bib-wrap"><pre id="bibtex">@inproceedings{liu2026strucemb,
   title = {Struc-EMB: The Potential of Structure-Aware Encoding in Language Embeddings},
   author = {Liu, Shikun and Wang, Haoyu and Li, Mufei and Li, Pan},
