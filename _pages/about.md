@@ -27,7 +27,7 @@ Specifically, my work spans topics in two main directions:
 - **LLMs and AI Agents:** multi-agent system, KV-cache manipulation, post-training, context management, and agentic data analysis.
 - **Trustworthy ML:** domain adaptation, out-of-distribution generalization, test-time adaptation and robust fine-tuning of foundation models, for reliable graph/geometric learning.
 
-Also, I am currently open to full-time and internship opportunities. Please feel free to reach out about any relevant opportunities!
+Also, I am open to full-time and internship opportunities in 2027. Please feel free to reach out about any relevant opportunities!
 
 
 # 🔥 News
