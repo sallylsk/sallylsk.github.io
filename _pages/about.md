@@ -31,7 +31,6 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 
 
 # 🔥 News
-- *2026.12*: &nbsp; I wrote [Beyond Sequences]({{ '/beyond-sequences/' | relative_url }}), a blog connecting several of our works around a shared theme: using structure in information and execution to make LLMs and agents more capable and efficient. Come check it out :)
 - *2026.09*: &nbsp;🎉🎉 Our paper [Parallel-Synthesis](https://arxiv.org/abs/2606.14672) is accepted by NeurIPS'26! Thanks to all my collaborators. See you in Atlanta:)
 - *2026.07*: &nbsp;🎉🎉 Our paper [Struc-EMB](https://arxiv.org/abs/2510.08774) is accepted by COLM'26! Thanks to all my collaborators.
 - *2026.06*: &nbsp; Our paper [Parallel-Synthesis](https://arxiv.org/abs/2606.14672) and [KVEraser](https://arxiv.org/abs/2606.17034) (lead by [Mufei](https://mufeili.github.io/)) are now available on arXiv. Feel free to check them out!
@@ -151,11 +150,11 @@ Tianchun Li\*, **Shikun Liu\***, Yongbin Feng\*, Garyfallia Paspalaki, Nhan V. T
 <a href="https://openreview.net/forum?id=kTIngiqLU-X"> <img alt="License" src="https://img.shields.io/static/v1?label=Pub&message=NeurIPS%2721&color=blue"></a>
 
 
-# Blog
+<span class='anchor' id='blog'></span>
 
-[**Beyond Sequences**]({{ '/beyond-sequences/' | relative_url }})
+# ✍️ Blog
 
-How document relationships and workflow dependencies can guide LLM context processing, and how pretrained models can adapt to these structures—with examples from Graph-KV, Struc-EMB, and Parallel-Synthesis.
+I wrote [Beyond Sequences]({{ '/beyond-sequences/' | relative_url }}), a blog connecting several of our works around a shared theme: using structure in information and execution to make LLMs and agents more capable and efficient. Come check it out :)
 
 
 <!-- # 🎖 Honors and Awards
