@@ -148,11 +148,6 @@ Tianchun Li\*, **Shikun Liu\***, Yongbin Feng\*, Garyfallia Paspalaki, Nhan V. T
 <a href="https://openreview.net/forum?id=kTIngiqLU-X"> <img alt="License" src="https://img.shields.io/static/v1?label=Pub&message=NeurIPS%2721&color=blue"></a>
 
 
-# Blog
-
-- [Beyond Sequences](/beyond-sequences/)
-
-
 <!-- # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
