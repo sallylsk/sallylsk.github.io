@@ -47,6 +47,7 @@ Also, I am currently open to full-time and internship opportunities. Please feel
 **Shikun Liu**, Mufei Li, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan, Pan Li\\
 <a href="https://arxiv.org/abs/2606.14672"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
 <a href="https://github.com/Graph-COM/Parallel-Synthesis"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+<a href="{{ '/projects/parallel-synthesis/' | relative_url }}" aria-label="Parallel-Synthesis project page"><img src="{{ '/images/project-page-badge.svg' | relative_url }}" alt="Project Page"></a>
 </div>
 </div>
 
@@ -67,6 +68,7 @@ Mufei Li, **Shikun Liu**, Dongqi Fu, Haoyu Wang, Yinglong Xia, Hong Li, Hong Yan
 **Shikun Liu**, Haoyu Wang, Mufei Li, Pan Li. \\
 <a href="https://arxiv.org/abs/2510.08774"><img src="https://img.shields.io/badge/-arXiv-grey?logo=gitbook&logoColor=white" alt="Paper"></a>
 <a href="https://github.com/Graph-COM/Struc-Emb"><img src="https://img.shields.io/badge/-Github-grey?logo=github" alt="Github"></a>
+<a href="{{ '/projects/struc-emb/' | relative_url }}" aria-label="Struc-EMB project page"><img src="{{ '/images/project-page-badge.svg' | relative_url }}" alt="Project Page"></a>
 </div>
 </div>
 
