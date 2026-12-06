@@ -159,7 +159,7 @@ Haoyu Wang, **Shikun Liu**, Rongzhe Wei, Pan Li. **ICML 2025**\\
 
 # ✍️ Blog
 
-I wrote [Beyond Sequences]({{ '/beyond-sequences/' | relative_url }}), a blog connecting several of our works around a shared theme: using structure in information and execution to make LLMs and agents more capable and efficient. Come check it out :)
+Here is the blog [Beyond Sequences]({{ '/beyond-sequences/' | relative_url }}), connecting several of our works around a shared theme: using structure in information and execution to make LLMs and agents more capable and efficient. Come check it out :)
 
 
 <!-- # 🎖 Honors and Awards

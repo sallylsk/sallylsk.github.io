@@ -145,3 +145,16 @@ h1:before, .anchor:before {
     margin: 0 auto;
     padding: 1.5rem 1rem 2rem;
 }
+
+.site-footer__welcome {
+    margin: 0;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .site-footer__welcome {
+        order: -1;
+        flex-basis: 100%;
+        text-align: left;
+    }
+}
